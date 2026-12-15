@@ -1,0 +1,37 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+.gradle/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+
+# Debug symbols and crash logs
+*.pdb
+*.pdb.meta
+*.mdb
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+
+# Packaged output
+*.apk
+*.aab
+*.unitypackage
+*.zip
